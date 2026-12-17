@@ -1,0 +1,3 @@
+# Select
+
+SELECT, WHERE, ORDER BY, DISTINCT, LIKE, NULL handling.
